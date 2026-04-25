@@ -1,0 +1,20 @@
+{
+    "name": "Android Development",
+    "image": "mcr.microsoft.com/devcontainers/java:17-bullseye",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:1": {},
+        "ghcr.io/devcontainers-contrib/features/android-sdk:1": {
+            "version": "latest",
+            "build_tools_version": "33.0.0"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "vscjava.vscode-java-pack",
+                "ms-vscode.vscode-typescript-next"
+            ]
+        }
+    },
+    "remoteUser": "vscode"
+}
